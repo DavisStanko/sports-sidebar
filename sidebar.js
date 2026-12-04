@@ -1,3 +1,6 @@
+// Sports Sidebar: a Chrome extension that shows live sports scores in a sidebar while you browse.
+// Copyright (C) 2026 Davis Stanko (https://davisstanko.com)
+// License: GPL-3.0-only (see LICENSE.md).
 // Constants
 const BASE_API_URL = "https://api.sofascore.com/api/v1";
 const BASE_APP_URL = "https://api.sofascore.app/api/v1";
